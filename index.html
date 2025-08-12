@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>고우현 – Link in bio</title>
+  <meta name="description" content="고우현의 최신 싱글, 뮤직비디오, 공연 예매, SNS 링크를 한 곳에." />
+  <meta name="theme-color" content="#8b5cf6" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="고우현 – Link in bio" />
+  <meta property="og:description" content="최신 작업과 공연 정보를 한 번에." />
+  <meta property="og:image" content="https://rhdngus3690.github.io/index/IMG_3552.jpg" />
+  <style>
+    :root{ --bg:#0b0b0f; --card:rgba(255,255,255,.08); --text:#f8fafc; --muted:#cbd5e1; --accent:#8b5cf6; --ring:rgba(139,92,246,.45); --border:rgba(255,255,255,.14);}
+    @media (prefers-color-scheme: light){ :root{ --bg:#fafafa; --card:rgba(0,0,0,.04); --text:#0b1220; --muted:#475569; --border:rgba(0,0,0,.12); --ring:rgba(99,102,241,.35);} }
+    /* Theme overrides */
+    body.warm { --bg:#f8f4ec; --card:rgba(255,255,255,.7); --text:#4a3728; --muted:#8b6f5c; --accent:#d4a373; --ring:rgba(212,163,115,.45); --border:rgba(74,55,40,.2); }
+    body.neon { --bg:#05010f; --card:rgba(255,255,255,.05); --text:#e0f7ff; --muted:#81d4fa; --accent:#ff00ff; --ring:rgba(255,0,255,.45); --border:rgba(255,0,255,.25); }
+    body.pastel { --bg:#f2f7fb; --card:rgba(255,255,255,.8); --text:#3e4a59; --muted:#7a8ca0; --accent:#a3c4f3; --ring:rgba(163,196,243,.45); --border:rgba(62,74,89,.2); }
+    *{ box-sizing:border-box }
+    body{ margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Apple SD Gothic Neo, Malgun Gothic; background:
+      radial-gradient(1200px 800px at 10% -10%, rgba(139,92,246,.16), transparent 60%),
+      radial-gradient(1000px 600px at 100% 0%, rgba(99,102,241,.12), transparent 60%), var(--bg); color:var(--text); line-height:1.6; transition: background .3s ease, color .3s ease; }
+    .wrap{ min-height:100dvh; display:grid; place-items:center; padding:36px 16px }
+    .card{ position:relative; width:100%; max-width:680px; padding:28px; border-radius:22px; background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03)); box-shadow: 0 20px 40px rgba(0,0,0,.25); border:1px solid var(--border); backdrop-filter: blur(10px) }
+    .profile{ display:flex; align-items:center; gap:16px }
+    .pfp{ width:84px; height:84px; border-radius:50%; overflow:hidden; border:1px solid var(--border); box-shadow: 0 10px 24px rgba(0,0,0,.25) }
+    .pfp img{ width:100%; height:100%; object-fit:cover }
+    .title{ font-size:28px; font-weight:800; letter-spacing:-.015em; margin:0 }
+    .tagline{ margin:.25rem 0 0 0; color:var(--muted) }
+    .badge{ position:absolute; top:14px; right:14px; display:inline-flex; align-items:center; gap:.5ch; font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#fff; background: linear-gradient(90deg, var(--accent), #6366f1); padding:8px 10px; border-radius:999px; margin-top:14px; border:1px solid rgba(255,255,255,.18) }
+    .badge .dot{ width:8px; height:8px; border-radius:50%; background:#fff; opacity:.9 }
+    .links{ list-style:none; padding:0; margin:22px 0 8px 0; display:grid; gap:12px }
+    .link{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 18px; border-radius:16px; text-decoration:none; border:1px solid var(--border); background: rgba(255,255,255,.03); color:var(--text); transition: transform .12s ease, background .15s ease, border-color .15s ease }
+    .link:hover{ transform: translateY(-1.5px); background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.28) }
+    .link:focus{ outline:none; box-shadow: 0 0 0 4px var(--ring) }
+    .l-left{ display:flex; align-items:center; gap:12px }
+    .label{ font-size:16px; font-weight:700; letter-spacing:.01em }
+    .chip{ font-size:11px; font-weight:800; color:#fff; padding:4px 8px; border-radius:999px; background: linear-gradient(90deg, var(--accent), #6366f1); border:1px solid rgba(255,255,255,.2) }
+    .footer{ opacity:.8; color:var(--muted); font-size:12px; margin-top:18px; text-align:center }
+    /* Theme switcher */
+    .themebar{ position:fixed; top:12px; right:12px; display:flex; gap:8px; background:var(--card); border:1px solid var(--border); padding:8px; border-radius:999px; backdrop-filter: blur(8px) }
+    .themebtn{ border:1px solid var(--border); background:transparent; color:var(--text); font-size:12px; padding:8px 10px; border-radius:999px; cursor:pointer; }
+    .themebtn:hover{ box-shadow:0 0 0 3px var(--ring) }
+    .themebtn[aria-pressed="true"]{ background: linear-gradient(90deg, var(--accent), #6366f1); color:#fff; }
+    @media (prefers-reduced-motion: reduce){ .link:hover{ transform:none } .card{ position:relative; transition:none } body{ transition:none } }
+  </style>
+
+<style>
+img {
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .card {
+    width: 95%;
+    padding: 15px;
+  }
+  .links a {
+    font-size: 14px;
+    padding: 10px;
+  }
+  h1 {
+    font-size: 1.5em;
+  }
+}
+</style>
+
+</head>
+<body>
+  <!-- Theme switcher UI -->
+  <nav class="themebar" aria-label="색상 테마 선택">
+    <button class="themebtn" data-theme="default" aria-pressed="true" title="기본">Default</button>
+    <button class="themebtn" data-theme="warm" title="따뜻한 감성">Warm</button>
+    <button class="themebtn" data-theme="neon" title="네온 스테이지">Neon</button>
+    <button class="themebtn" data-theme="pastel" title="파스텔 새벽">Pastel</button>
+  </nav>
+  <main class="wrap">
+    <section class="card" aria-label="고우현 링크 모음">
+      <header class="profile">
+        <div class="pfp" aria-hidden="true">
+          <img src="IMG_3552.jpg" alt="고우현 프로필"/>
+        </div>
+        <div>
+          <h1 class="title">고우현</h1>
+          <p class="tagline">Acoustic storyteller🎤</p>
+          <span class="badge" aria-label="새 싱글 공개"><span class="dot" aria-hidden="true">
+        </div>
+      </header>
+      <ul class="links" role="list">
+        <li><a class="link" href="https://open.spotify.com/artist/6gjwVY5stg36PIfnMgFHG5?si=yUBQiXkOR_y61nCTsHs1uQ" target="_blank" rel="noopener"><span class="l-left">🎧 <span class="label">Spotify</span></span><span class="chip">Listen</span></a></li>
+        <li><a class="link" href="https://www.melon.com/artist/timeline.htm?artistId=3085361" target="_blank" rel="noopener"><span class="l-left">🎵 <span class="label">Melon</span></span><span class="chip">Stream</span></a></li>
+        <li><a class="link" href="https://music.apple.com/kr/artist/%EA%B3%A0%EC%9A%B0%ED%98%84/1615671235" target="_blank" rel="noopener"><span class="l-left">🍎 <span class="label">Apple Music</span></span><span class="chip">Listen</span></a></li>
+        <li><a class="link" href="https://youtube.com/channel/UCe6mp8mho8CfUnuYG2zzK9Q?si=h_X2AwcyTPjJuZJc" target="_blank" rel="noopener"><span class="l-left">📺 <span class="label">YouTube</span></span><span class="chip">Watch</span></a></li>
+        <li><a class="link" href="https://www.youtube.com/watch?v=XF7i87Wpu-U" target="_blank" rel="noopener"><span class="l-left">🔥 <span class="label">모닥불 [MV]</span></span><span class="chip">Watch</span></a></li>
+        <li><a class="link" href="https://www.instagram.com/u_h.yn?igsh=MWNpZTk4d2dteWlveA%3D%3D&utm_source=qr" target="_blank" rel="noopener"><span class="l-left">📷 <span class="label">Instagram</span></span><span class="chip">Follow</span></a></li>
+        <li><a class="link" href="mailto:rhdngus3690@naver.com"><span class="l-left">📧 <span class="label">Contact</span></span><span class="chip">Email</span></a></li>
+      </ul>
+      <footer class="footer">© 2025 고우현 Official Site.</footer>
+    </section>
+  </main>
+  <script>
+    // Persist theme between visits
+    const saved = localStorage.getItem('theme');
+    if (saved && saved !== 'default') document.body.className = saved;
+    updatePressed(saved || 'default');
+    function updatePressed(active) {
+      document.querySelectorAll('.themebtn').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.theme === active ? 'true' : 'false');
+      });
+    }
+    document.querySelectorAll('.themebtn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const theme = btn.dataset.theme;
+        document.body.className = (theme === 'default') ? '' : theme;
+        localStorage.setItem('theme', theme);
+        updatePressed(theme);
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+<!-- YouTube Player API -->
+<script src="https://www.youtube.com/iframe_api"></script>
+<div id="player" style="display:none;"></div>
+<button id="music-toggle" style="position:fixed;bottom:20px;left:20px;z-index:1000;padding:8px 12px;font-size:14px;border:none;border-radius:4px;background:var(--accent);color:white;cursor:pointer;">
+▶ Song Play
+</button>
+<script>
+  var player;
+  function onYouTubeIframeAPIReady() {
+    player = new YT.Player('player', {
+      height: '0',
+      width: '0',
+      videoId: 'XF7i87Wpu-U', // 모닥불 MV ID
+      playerVars: { 'playsinline': 1 }
+    });
+  }
+  document.getElementById('music-toggle').addEventListener('click', function(){
+    if(player && player.getPlayerState() === YT.PlayerState.PLAYING){
+      player.pauseVideo();
+      this.textContent = '▶ Song Play';
+    } else {
+      player.playVideo();
+      this.textContent = '⏸ Pause';
+    }
+  });
+</script>
+</body>
+</html>
